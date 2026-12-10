@@ -1,7 +1,5 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
-* Updated the minimum dependency version to [@lando/mariadb@1.8.0](https://github.com/lando/mariadb/releases/tag/v1.8.0)
-* Updated the minimum dependency version to [@lando/postgres@1.6.0](https://github.com/lando/postgres/releases/tag/v1.6.0)
 * Fixed MySQL 8.4 startup failure by removing hardcoded `mysql_native_password` authentication [lando/mysql#69](https://github.com/lando/mysql/issues/69)
 * Fixed race condition in release promote job [#72](https://github.com/lando/joomla/pull/72)
 * Removed `--ansi` flag from composer tooling command to prevent escape codes in redirected output
